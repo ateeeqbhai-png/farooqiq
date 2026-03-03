@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl" id="html-tag">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admission Form - Madrasa Arabia Farooqia Arifwala">
+    <title data-ur="داخلہ فارم - مدرسہ عربیہ فاروقیہ" data-en="Admission Form - Madrasa Arabia Farooqia">داخلہ فارم -
+        مدرسہ عربیہ فاروقیہ</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .back-btn-box {
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body class="lang-ur">
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-container" style="justify-content: space-between;">
+            <div class="logo-box">
+                <img src="assets/logo_real.jpg" alt="Madrasa Logo" class="logo-img">
+                <div class="logo-text">
+                    <h1 class="logo-title trans" data-ur="مدرسہ عربیہ فاروقیہ" data-en="Madrasa Arabia Farooqia">مدرسہ
+                        عربیہ فاروقیہ</h1>
+                    <span class="logo-subtitle trans" data-ur="عارفوالہ" data-en="Arifwala">عارفوالہ</span>
+                </div>
+            </div>
+
+            <div class="back-btn-box">
+                <a href="index.html" class="btn btn-primary trans" data-ur="واپس جائیں" data-en="Go Back">واپس جائیں <i
+                        class="fa-solid fa-arrow-left" style="margin-right: 8px;"></i></a>
+            </div>
+
+            <div class="lang-switch">
+                <button id="btn-ur" class="lang-btn active">اردو</button>
+                <div class="separator">|</div>
+                <button id="btn-en" class="lang-btn">English</button>
+            </div>
+
+            <button class="menu-toggle" id="mobile-menu-btn" style="display:none;">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="admission-form-section" style="padding-top: 150px; padding-bottom: 100px;">
+        <div class="container">
+            <div class="admission-form-wrapper"
+                style="max-width: 800px; margin: 0 auto; background: var(--glass-bg); padding: 40px; border-radius: var(--border-radius); border: 1px solid var(--glass-border); box-shadow: var(--shadow);">
+                <form class="admission-form" action="#" method="POST" id="enroll-form"
+                    onsubmit="event.preventDefault(); alert(document.documentElement.lang === 'en' ? 'Your application has been received. Thank you!' : 'آپ کی درخواست موصول ہو گئی ہے۔ شکریہ!');">
+                    <h3 class="trans" data-ur="آن لائن داخلہ فارم" data-en="Online Admission Form"
+                        style="text-align: center; margin-bottom: 30px; color: var(--text-dark); font-family: 'Noto Nastaliq Urdu', serif; font-size: 2rem;">
+                        آن لائن داخلہ فارم</h3>
+
+                    <div class="form-grid"
+                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                        <div class="form-group" style="display: flex; flex-direction: column;">
+                            <label class="trans" data-ur="طالب علم کا نام :" data-en="Student Name :"
+                                style="margin-bottom: 8px; font-weight: 600; color: var(--text-dark);">طالب علم کا نام
+                                :</label>
+                            <input type="text" class="form-control" required placeholder=""
+                                style="padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit;">
+                        </div>
+                        <div class="form-group" style="display: flex; flex-direction: column;">
+                            <label class="trans" data-ur="والد کا نام :" data-en="Father's Name :"
+                                style="margin-bottom: 8px; font-weight: 600; color: var(--text-dark);">والد کا نام
+                                :</label>
+                            <input type="text" class="form-control" required
+                                style="padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit;">
+                        </div>
+                        <div class="form-group" style="display: flex; flex-direction: column;">
+                            <label class="trans" data-ur="تاریخ پیدائش :" data-en="Date of Birth :"
+                                style="margin-bottom: 8px; font-weight: 600; color: var(--text-dark);">تاریخ پیدائش
+                                :</label>
+                            <input type="date" class="form-control" required
+                                style="direction: ltr; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit;">
+                        </div>
+                        <div class="form-group" style="display: flex; flex-direction: column;">
+                            <label class="trans" data-ur="موبائل نمبر :" data-en="Mobile Number :"
+                                style="margin-bottom: 8px; font-weight: 600; color: var(--text-dark);">موبائل نمبر
+                                :</label>
+                            <input type="tel" class="form-control"
+                                style="direction: ltr; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit;"
+                                required placeholder="03XXXXXXXXX">
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="display: flex; flex-direction: column; margin-top: 20px;">
+                        <label class="trans" data-ur="شعبہ منتخب کریں :" data-en="Select Department :"
+                            style="margin-bottom: 8px; font-weight: 600; color: var(--text-dark);">شعبہ منتخب کریں
+                            :</label>
+                        <select class="form-control trans-select" required
+                            style="padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit;">
+                            <option value="" disabled selected class="trans" data-ur="منتخب کریں..."
+                                data-en="Select...">منتخب کریں...</option>
+                            <option value="hifz" class="trans" data-ur="حفظ القرآن" data-en="Hifz-ul-Quran">حفظ القرآن
+                            </option>
+                            <option value="darse_nizami" class="trans" data-ur="درس نظامی" data-en="Dars-e-Nizami">درس
+                                نظامی</option>
+                            <option value="school" class="trans" data-ur="عصری علوم" data-en="Contemporary Sciences">
+                                عصری علوم</option>
+                            <option value="maktab" class="trans" data-ur="مکتب" data-en="Maktab">مکتب</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" style="display: flex; flex-direction: column; margin-top: 20px;">
+                        <label class="trans" data-ur="مکمل پتہ :" data-en="Full Address :"
+                            style="margin-bottom: 8px; font-weight: 600; color: var(--text-dark);">مکمل پتہ :</label>
+                        <textarea class="form-control" rows="3" required
+                            style="padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit; resize: vertical;"></textarea>
+                    </div>
+
+                    <div class="form-submit-box text-center" style="margin-top: 30px; text-align: center;">
+                        <button type="submit" class="btn btn-primary btn-submit-form trans" data-ur="درخواست جمع کریں"
+                            data-en="Submit Application" style="padding: 12px 30px; font-size: 1.1rem;">درخواست جمع
+                            کریں</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bottom">
+            <div class="container line">
+                <p class="trans" data-ur="&copy; 2026 مدرسہ عربیہ فاروقیہ عارفوالہ۔ جملہ حقوق محفوظ ہیں۔"
+                    data-en="&copy; 2026 Madrasa Arabia Farooqia Arifwala. All rights reserved.">&copy; 2026 مدرسہ عربیہ
+                    فاروقیہ عارفوالہ۔ جملہ حقوق محفوظ ہیں۔</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+    <script>
+        // Adjust for RTL arrow icon logic if language changes
+        const langBtnUr = document.getElementById('btn-ur');
+        const langBtnEn = document.getElementById('btn-en');
+        const arrowIcon = document.querySelector('.fa-arrow-left');
+
+        function updateArrow() {
+            if (document.documentElement.lang === 'en') {
+                arrowIcon.classList.remove('fa-arrow-left');
+                arrowIcon.classList.add('fa-arrow-right');
+                arrowIcon.style.marginRight = '0';
+                arrowIcon.style.marginLeft = '8px';
+            } else {
+                arrowIcon.classList.remove('fa-arrow-right');
+                arrowIcon.classList.add('fa-arrow-left');
+                arrowIcon.style.marginLeft = '0';
+                arrowIcon.style.marginRight = '8px';
+            }
+        }
+
+        langBtnUr.addEventListener('click', updateArrow);
+        langBtnEn.addEventListener('click', updateArrow);
+        // Initial setup
+        setTimeout(updateArrow, 100);
+    </script>
+</body>
+
+</html>
